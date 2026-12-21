@@ -1,0 +1,182 @@
+
+/* General page styling */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f3ff;
+    color: #252447;
+}
+
+.expense-app {
+    min-height: 100vh;
+    padding: 35px 0 50px;
+    background: linear-gradient(135deg, #f4f3ff, #e9e7ff);
+}
+
+/* Main heading */
+
+.page-heading {
+    text-align: center;
+    color: #5546c8;
+    font-weight: 800;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Form card */
+
+.expense-card {
+    background: white;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(80, 65, 160, 0.12);
+    max-width: 950px;
+    margin: auto;
+}
+
+.expense-card h3 {
+    color: #5546c8;
+    font-weight: 700;
+}
+
+/* Form labels */
+
+.expense-card .form-label {
+    font-weight: 600;
+    color: #48446c;
+}
+
+/* Form inputs */
+
+.expense-card .form-control {
+    border: 1px solid #dedaf7;
+    border-radius: 10px;
+    padding: 11px;
+    transition: 0.3s;
+}
+
+.expense-card .form-control:focus {
+    border-color: #7665e8;
+    box-shadow: 0 0 0 3px rgba(118, 101, 232, 0.15);
+}
+
+/* Purple button */
+
+.btn-purple {
+    background: linear-gradient(135deg, #7665e8, #5546c8);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-purple:hover {
+    background: #4838b5;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* View expenses button */
+
+.btn-view {
+    background: linear-gradient(135deg, #20b99a, #12836e);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-view:hover {
+    background: #107d69;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Table card */
+
+.expense-table-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 30px rgba(80, 65, 160, 0.12);
+}
+
+/* Table */
+
+.expense-table {
+    vertical-align: middle;
+    white-space: nowrap;
+    margin-bottom: 0;
+}
+
+.expense-table thead th {
+    background: #5546c8;
+    color: white;
+    padding: 15px;
+    border: none;
+}
+
+.expense-table tbody td {
+    padding: 13px;
+    color: #48446c;
+}
+
+.expense-table tbody tr:nth-child(even) {
+    background: #f6f4ff;
+}
+
+.expense-table tbody tr:hover {
+    background: #ebe8ff;
+}
+
+/* Edit button */
+
+.btn-edit {
+    background: #f5b942;
+    color: #332600;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.btn-edit:hover {
+    background: #e5a51f;
+    color: #332600;
+}
+
+/* Delete button */
+
+.btn-delete {
+    background: #e74c66;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.btn-delete:hover {
+    background: #c92f4d;
+    color: white;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    .expense-app {
+        padding: 20px 0;
+    }
+
+    .expense-table-card {
+        padding: 10px;
+    }
+
+    .page-heading {
+        font-size: 24px;
+    }
+}
